@@ -10,6 +10,7 @@
 
 module.exports.routes = {
 
+  'GET /blog': { view: 'pages/blog' },
   /***************************************************************************
   *                                                                          *
   * Make the view located at `views/homepage.ejs` your home page.            *
