@@ -34,28 +34,34 @@
     <!--STYLES-->
     <link rel="stylesheet" href="/styles/importer.css">
     <!--STYLES END-->
-  </head>
-<style>
-        header {
-        background-color: white; 
-        text-align: center;
-        font-size: xx-large;
-        color: black;
-      }
-      body {
-        background-color: black;
-        color: orange;
-      }
-      h1 {
-        text-align: center;
-    }
+   <style>
+   header {
+    background-color: white;
+    text-align: center;
+    font-size: xx-large;
+  }
+  header a {
+    color: blue;
+  }
+  body {
+    background-color: black;
+    color: orange;
+  }
+  h1, .center {
+    text-align: center;
+  }
+  a {
+    color: whitesmoke;
+  }
 </style>
+</style>
+  </head>
   <body>
-    <header>
-  <a href="/" style="color: blue;">Home</a> |
-  <a href="/syllabus" style="color: blue;">Syllabus</a> |
-  <a href="/blog" style="color: blue;">Blog</a> 
-</header> 
+<header>
+  <a href="/">Home</a> |
+  <a href="/syllabus">Syllabus</a> |
+  <a href="/blog">Blog</a>
+</header>
     <%- body %>
 
 
