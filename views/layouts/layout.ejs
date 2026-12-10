@@ -4,7 +4,7 @@
     <title>Web Development</title>
 
     <!-- Viewport mobile tag for sensible mobile support -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <%/* If you want to discourage search engines from indexing this site, uncomment the following line: */%>
     <%/* <meta name="robots" content="noindex"> */%>
@@ -35,13 +35,11 @@
     <link rel="stylesheet" href="/styles/importer.css">
     <!--STYLES END-->
   <style>
-  header {
-    background-color: white;
-    text-align: center;
-    font-size: xx-large;
-  }
   header a {
     color: blue;
+    text-decoration: none;
+    padding: 0 12px;
+    font-weight: bold;
   }
   body {
     background-color: black;
@@ -70,15 +68,22 @@
   header {
     padding: 16px;
     margin-bottom: 24px;
+    background-color: white;
+    text-align: center;
+    font-size: xx-large;
+  }
+  header a:hover {
+  text-decoration: underline;
   }
 </style>
   </head>
+
   <body>
-<header>
-  <a href="/">Home</a> |
-  <a href="/syllabus">Syllabus</a> |
-  <a href="/blog">Blog</a>
-</header>
+    <header>
+      <a href="/">Home</a> |
+      <a href="/syllabus">Syllabus</a> |
+      <a href="/blog">Blog</a>
+    </header>
     <%- body %>
 
 
