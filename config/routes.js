@@ -10,7 +10,7 @@
 
 module.exports.routes = {
 
-  'GET /blog': { view: 'pages/blog' },
+  'GET /blog': 'PostController.index',
   'GET /syllabus': { view: 'pages/syllabus' },
   /***************************************************************************
   *                                                                          *
