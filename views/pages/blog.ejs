@@ -1,5 +1,11 @@
 <h1>ECCS 2441 - Blog</h1>
+
+<% if (posts.length === 0) { %>
+  <p>No blog posts yet.</p>
+<% } %>
+
 <% posts.forEach(function (post) { %>
   <h2><%= post.title %></h2>
   <p><%= post.body %></p>
+  <hr/>
 <% }) %>

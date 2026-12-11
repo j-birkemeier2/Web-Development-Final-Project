@@ -1,0 +1,32 @@
+<h1>Edit Blog Posts</h1>
+
+<p>
+    <a href="/new-post">Create a New Post</a>
+</p>
+
+<% if (posts.length === 0) { %>
+    <p>No blog posts yet.</p>
+<% } %>
+
+<% posts.forEach(function (post) { %>
+    <div>
+        <form action="/update-post/<%= post.id %>" method="post">
+            <div>
+                <label for="title-<%= post.id %>">Topic Title</label>
+                <input type="text" name="title" id="title-<%= post.id %>" value="<%= post.title %>" required/>
+            </div>
+
+            <div>
+                <label for="body-<%= post.id %>">Post Body</label>
+                <textarea name="body" id="body-<%= post.id %>" rows="6" required><%= post.body %></textarea>
+            </div>
+
+            <input type="submit" value="Save Changes"/>
+        </form>
+
+        <form action="/delete-post/<%= post.id %>" method="post">
+            <input type="submit" value="Delete Post"/>
+        </form>
+        <hr/>
+    </div>
+<% }) %>

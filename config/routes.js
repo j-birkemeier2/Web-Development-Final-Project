@@ -10,8 +10,13 @@
 
 module.exports.routes = {
 
-  'GET /blog': 'PostController.index',
-  'GET /syllabus': { view: 'pages/syllabus' },
+'GET /blog': { action: 'post/index' },
+'GET /syllabus': { view: 'pages/syllabus' },
+'GET /new-post': { view: 'pages/new-post' },
+'POST /create-post': { action: 'post/create' },
+'GET /edit-posts': { action: 'post/manage' },
+'POST /update-post/:id': { action: 'post/update' },
+'POST /delete-post/:id': { action: 'post/destroy' },
   /***************************************************************************
   *                                                                          *
   * Make the view located at `views/homepage.ejs` your home page.            *
