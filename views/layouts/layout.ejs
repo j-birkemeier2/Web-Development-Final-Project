@@ -40,9 +40,8 @@
     color: white;
     font-family: system-ui,Arial, Helvetica, sans-serif;
     line-height: 1.6;
-   max-width: 900px;
-   margin: 0 auto;
-   padding: 0 16px;
+    margin: 0 auto;
+    padding: 0 16px;
   }
   .center {
     text-align: center;
@@ -72,14 +71,21 @@
     color: black;
   }
   header a:hover {
-  text-decoration: underline;
+    text-decoration: underline;
   }
-    header a {
+  header a {
     color: black;
     text-decoration: none;
     padding: 0 12px;
     font-weight: bold;
   }
+  .site-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 3px solid orange;
+  }
+  
 </style>
   </head>
 
@@ -89,6 +95,8 @@
       <a href="/syllabus">Syllabus</a> |
       <a href="/blog">Blog</a>
     </header>
+
+  
     <%- body %>
 
 
@@ -160,5 +168,15 @@
     <!--SCRIPTS-->
     <script src="/dependencies/sails.io.js"></script>
     <!--SCRIPTS END-->
+
+    <footer class="site-footer">
+
+      <p>Constructed by Ian Kropp</p>
+      <p>Website developed by Jarrett Birkemeier</p>
+      <p>
+        <a href="mailto:i-kropp@onu.edu">i-kropp@onu.edu</a> |
+        <a href="https://iankropp.com/">iankropp.com</a>
+      </p>
+    </footer>
   </body>
 </html>
