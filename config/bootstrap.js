@@ -10,6 +10,13 @@
  */
 
 module.exports.bootstrap = async function() {
+  if (await Post.count() === 0) {
+    await Post.createEach([
+      { title: 'HTML', body: 'HTML structures the content of a web page.' },
+      { title: 'CSS', body: 'CSS controls how a page looks.' },
+      { title: 'Model View Controller', body: 'MVC splits an app into data (model), pages (view), and logic (controller).' },
+    ]);
+  }
 
   // By convention, this is a good place to set up fake data during development.
   //
